@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="48mm" height="48mm" viewBox="0 0 240 240"
+     role="img" aria-labelledby="title description">
+  <title id="title">Riverwalk</title>
+  <desc id="description">A round community trail emblem with a single stone arch over running water and two golden willow leaves.</desc>
+
+  <g id="roundel" inkscape:groupmode="layer" inkscape:label="Roundel">
+    <circle id="field-and-rim" cx="120" cy="120" r="114"
+            fill="#faf3e0" stroke="#183f38" stroke-width="6"/>
+  </g>
+
+  <g id="river" inkscape:groupmode="layer" inkscape:label="River" fill="#296f70">
+    <path id="river-and-currents" fill-rule="evenodd"
+          d="M23.18 145
+             C52 148 77 160 112 152
+             C149 143 175 134 216.82 145
+             A100 100 0 0 1 23.18 145 Z
+             M39 158
+             C65 167 87 170 119 159
+             C142 151 159 149 173 152
+             C155 153 141 158 120 165
+             C89 176 60 171 39 158 Z
+             M91 192
+             C109 189 126 182 146 174
+             C165 167 180 167 195 171
+             C176 171 164 175 146 182
+             C124 190 108 194 91 192 Z"/>
+  </g>
+
+  <g id="bridge" inkscape:groupmode="layer" inkscape:label="Bridge" fill="#183f38">
+    <path id="arch-and-abutments"
+          d="M28 119 H40
+             C66 104 89 93 120 93
+             C151 93 174 104 200 119 H212 V137
+             C199 134 187 133 173 134
+             C162 118 145 109 122 109
+             C97 109 76 124 68 146
+             C54 145 41 141 28 139 Z"/>
+    <path id="parapet"
+          d="M28 109 H39
+             C64 94 89 82 120 82
+             C151 82 176 94 201 109 H212 V115 H200
+             C174 100 151 89 120 89
+             C89 89 66 100 40 115 H28 Z"/>
+  </g>
+
+  <g id="willow" inkscape:groupmode="layer" inkscape:label="Willow" fill="#aa7027">
+    <path id="twig" d="M117 55 Q140 43 164 39"
+          fill="none" stroke="#aa7027" stroke-width="3.5" stroke-linecap="round"/>
+    <path id="left-leaf"
+          d="M126 50
+             C105 42 86 48 66 66
+             C83 62 106 70 126 50 Z"/>
+    <path id="right-leaf"
+          d="M147 44
+             C132 46 116 59 108 75
+             C127 72 144 62 147 44 Z"/>
+  </g>
+</svg>

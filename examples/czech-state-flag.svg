@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="300" height="200" viewBox="0 0 300 200">
+  <title>State flag of the Czech Republic</title>
+  <desc>Two equal horizontal bands and a blue hoist wedge reaching the page center.
+  Geometry follows the Czech state flag. Screen colors follow the September 2011
+  Commons reference. The field and wedge can be edited separately.</desc>
+  <g id="field" inkscape:groupmode="layer" inkscape:label="Field">
+    <rect id="white-band" x="0" y="0" width="300" height="100" fill="#ffffff"/>
+    <rect id="red-band" x="0" y="100" width="300" height="100" fill="#d7141a"/>
+  </g>
+  <g id="hoist" inkscape:groupmode="layer" inkscape:label="Hoist wedge">
+    <polygon id="blue-wedge" points="0,0 150,100 0,200" fill="#11457e"/>
+  </g>
+</svg>

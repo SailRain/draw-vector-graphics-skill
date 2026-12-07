@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="720" height="160" viewBox="0 0 720 160">
+  <title>Bellflower border</title>
+  <desc>Original repeating floral ornament. The first flowering vine is the editable
+  source. Its two linked neighbors are translated by one and two 240-unit periods.</desc>
+  <g id="ground" inkscape:groupmode="layer" inkscape:label="Ground and rules">
+    <rect id="paper" width="720" height="160" fill="#f8efd9"/>
+    <path id="frame-rules" fill="none" stroke="#b48349" stroke-width="2" d="M0 10h720 M0 150h720"/>
+  </g>
+  <g id="border" inkscape:groupmode="layer" inkscape:label="Flowering vine">
+    <g id="repeat-unit" inkscape:label="Repeat unit (edit here)">
+      <path id="stem" fill="none" stroke="#254c46" stroke-width="5" stroke-linecap="round"
+            d="M0 92 C40 92 53 123 98 117 S164 83 198 85 Q219 92 240 92"/>
+      <path id="flower-stalk" fill="none" stroke="#254c46" stroke-width="4" stroke-linecap="round"
+            d="M84 117 Q99 103 100 84 Q100 61 114 52"/>
+      <g id="foliage" inkscape:label="Leaves">
+        <path id="leaf-left" fill="#3d7967" d="M94 99 Q53 96 45 55 Q82 60 94 99Z"/>
+        <path id="leaf-lower" fill="#254c46" d="M135 106 Q143 128 182 134 Q171 112 135 106Z"/>
+        <path id="leaf-tip" fill="#719370" d="M175 88 Q179 56 206 40 Q211 65 175 88Z"/>
+        <path id="leaf-veins" fill="none" stroke="#f8efd9" stroke-width="1.7" stroke-linecap="round"
+              d="M56 66 Q74 80 85 90 M145 112l23 15 M182 77q11-15 17-25"/>
+      </g>
+      <g id="bellflower" inkscape:label="Flower">
+        <path id="petals" fill="#be503f" d="M96 57 Q98 49 108 46 Q116 42 118 25 Q126 27 129 38 Q141 26 154 28 Q152 38 143 48 Q154 48 162 54 Q144 69 125 68 Q110 68 100 61Z"/>
+        <path id="petal-light" fill="#ec9970" d="M106 56 Q121 51 126 40 Q124 49 119 55 Q134 49 146 36 Q141 49 126 58 Q139 58 151 54 Q136 65 120 63Z"/>
+        <path id="calyx" fill="#254c46" d="M96 57 Q103 56 109 47 Q110 54 108 58 Q118 57 124 54 Q119 65 108 66 Q99 67 96 61Z"/>
+      </g>
+    </g>
+    <use id="repeat-two" x="240" xlink:href="#repeat-unit"/>
+    <use id="repeat-three" x="480" xlink:href="#repeat-unit"/>
+  </g>
+</svg>
