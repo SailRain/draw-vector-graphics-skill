@@ -47,6 +47,7 @@ The deliverable is one editable SVG with a replaceable bridge. The print use inf
 | [Riverwalk emblem](examples/riverwalk.svg) | Check the single opening at a small size, then hide the whole bridge. |
 | [Czech state flag](examples/czech-state-flag.svg) | Hide the hoist wedge, then select a single band inside the field. |
 | [Bellflower border](examples/bellflower-border.svg) | Edit the first repeat unit and see its two linked neighbors follow. |
+| [Arms of Dawnford](examples/dawnford-arms.svg) | Explore an original civic coat of arms. Hide either supporter, recolor one star inside the shield, or edit the motto along its scroll. |
 
 The emblem and floral border are original compositions. The flag uses the Czech state's adopted half-length wedge and 2:3 height-to-length ratio. Its screen colors follow the September 20, 2011 Commons rendering. The geometry was constructed from the description. [Czech government flag history](https://vlada.gov.cz/en/clenove-vlady/historie-minulych-vlad/historie-statni-vlajky/the-czech-republics-national-flag-19198) · [Color and rendering reference](https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg)
 
