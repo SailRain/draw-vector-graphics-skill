@@ -9,6 +9,14 @@
   <a href="https://sailrain.github.io/"><img src="https://img.shields.io/badge/A%20SailRain-work-00897B?style=flat" alt="A SailRain work" /></a>
 </p>
 
+<p align="center">
+  <a href="examples/dawnford-arms.svg">
+    <img src="examples/dawnford-arms.svg" width="560" alt="A stag and a heron flank a teal shield bearing a golden water gate above three silver waves." />
+  </a>
+  <br />
+  <em>The Arms of Dawnford</em> · Drawn with this skill in nine editable Inkscape layers.
+</p>
+
 ---
 
 ## Current capabilities
