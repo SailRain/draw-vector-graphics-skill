@@ -23,7 +23,7 @@
 
 Draw original compositions from text, redraw a specified image, reconstruct a dated design from multiple sources, or follow a modern construction specification. The agent chooses the method and groups objects by what an editor may want to select, hide, recolor, or replace. A comparison or identification request can be answered directly in the conversation.
 
-The default deliverable is **one layered Inkscape SVG per drawing**, both the finished graphic and the editable master. Request additional exports or versions explicitly. Sources, version choices, design assumptions, and remaining uncertainties accompany the drawing in the reply.
+The default deliverable is **one layered Inkscape SVG per drawing**, both the finished graphic and the editable master. The skill includes document-level Short title or Image title metadata only when you explicitly request that field. Request additional exports or versions explicitly. Sources, version choices, design assumptions, and remaining uncertainties accompany the drawing in the reply.
 
 ## Installation
 
